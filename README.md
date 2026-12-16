@@ -25,10 +25,7 @@ House Sales in King County, USA (Kaggle): 21,613 sales from May 2014 to May 2015
 - Feature importances are predictive, not causal.
 
 ## Files
-- 'ECON3916_Final-Project_Predicting-House-Sale-Prices.ipynb': cleaning, EDA and modeling
-- 'app-py': the Streamlit dashboard
-- 'requirements. txt': packages needed to run the dashboard
-- 'data/kc_house_data.csv': the dataset
-
-## Q & A
-Question and Answers
+- ECON3916_Final-Project_Predicting-House-Sale-Prices.ipynb: cleaning, EDA and modeling
+- app-py: the Streamlit dashboard
+- requirements.txt: packages needed to run the dashboard
+- data/kc_house_data.csv: the dataset
